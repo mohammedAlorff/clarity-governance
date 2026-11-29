@@ -72,8 +72,7 @@ Node.js is needed for JavaScript syntax and frontend behavior checks. GitHub Act
 
 ## Documentation
 
-- [دليل التسليم والتشغيل بالعربية](docs/handover.md): ترتيب GP وخطوات التشغيل الفعلي والإعداد.
-- [GitHub upload guide](docs/github-upload.md): create a clean repository and push this project.
+ - [GitHub upload guide](docs/github-upload.md): create a clean repository and push this project.
 - [Configuration](docs/configuration.md): credentials, connection settings, and budgets.
 - [Architecture](docs/architecture.md): module responsibilities and data flow.
 - [Privacy](docs/privacy.md): outbound controls and their limitations.
